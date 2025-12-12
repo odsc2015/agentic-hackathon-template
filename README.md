@@ -1,42 +1,34 @@
-# Agentic AI App Hackathon Template
+# PodVibe.fm
 
-Welcome! This repository is your starting point for the **Agentic AI App Hackathon**. It includes:
+> "Skip the fluff. Get the wisdom."
 
-- A consistent folder structure  
-- An environment spec (`environment.yml` or `Dockerfile`)  
-- Documentation placeholders to explain your design and demo
+Transform hour-long podcasts into bite-sized insights you can consume in minutes. Our AI extracts the 20% that matters—giving you 80% of the value—so you can level up without the time commitment.
 
-## 📋 Submission Checklist
+## Getting Started
 
-- [ ] All code in `src/` runs without errors  
-- [ ] `ARCHITECTURE.md` contains a clear diagram sketch and explanation  
-- [ ] `EXPLANATION.md` covers planning, tool use, memory, and limitations  
-- [ ] `DEMO.md` links to a 3–5 min video with timestamped highlights  
+### Prerequisites
 
+- [Bun](https://bun.sh/) v1.0+
 
-## 🚀 Getting Started
+### Installation
 
-1. **Clone / Fork** this template.  Very Important. Fork Name MUST be the same name as the teamn name
+```bash
+bun install
+```
 
+### Development
 
-## 📂 Folder Layout
+```bash
+bun run dev
+```
 
-![Folder Layout Diagram](images/folder-githb.png)
+Opens at http://localhost:5173
 
+## About
 
+**Perfect for:**
+- Commuters who want to learn on-the-go
+- Content creators hunting for viral-worthy insights
+- Anyone who's tired of 3-hour episodes just to find 10 minutes of gold
 
-## 🏅 Judging Criteria
-
-- **Technical Excellence **  
-  This criterion evaluates the robustness, functionality, and overall quality of the technical implementation. Judges will assess the code's efficiency, the absence of critical bugs, and the successful execution of the project's core features.
-
-- **Solution Architecture & Documentation **  
-  This focuses on the clarity, maintainability, and thoughtful design of the project's architecture. This includes assessing the organization and readability of the codebase, as well as the comprehensiveness and conciseness of documentation (e.g., GitHub README, inline comments) that enables others to understand and potentially reproduce or extend the solution.
-
-- **Innovative Gemini Integration **  
-  This criterion specifically assesses how effectively and creatively the Google Gemini API has been incorporated into the solution. Judges will look for novel applications, efficient use of Gemini's capabilities, and the impact it has on the project's functionality or user experience. You are welcome to use additional Google products.
-
-- **Societal Impact & Novelty **  
-  This evaluates the project's potential to address a meaningful problem, contribute positively to society, or offer a genuinely innovative and unique solution. Judges will consider the originality of the idea, its potential real‑world applicability, and its ability to solve a challenge in a new or impactful way.
-
-
+Think: TikTok-length knowledge drops from your favorite podcasts—actionable, shareable, and scroll-stopping.
